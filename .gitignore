@@ -1,0 +1,24 @@
+# Compiled Object and Binary Files
+*.o
+*.obj
+*.out
+*.exe
+*.bin
+*.elf
+*.lst
+*.map
+*.sym
+
+# SASM / Temporary Build Files
+program
+program.exe
+*.sasm
+*.tmp
+*.log
+
+# OS and Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
